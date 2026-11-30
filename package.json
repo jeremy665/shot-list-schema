@@ -1,0 +1,45 @@
+{
+  "name": "shot-list-schema",
+  "version": "1.0.0",
+  "description": "Zero-dependency film and video shot-list schema, scene validator, setup time rollup, and CSV/Markdown production exporter.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "shot-list",
+    "filmmaking",
+    "video-production",
+    "storyboard",
+    "cinema",
+    "call-sheet",
+    "csv"
+  ],
+  "author": "Jeremy Adams <jeremy@theseoagent.ai>",
+  "license": "MIT",
+  "homepage": "https://shotlisttemplate.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremy665/shot-list-schema.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/shot-list-schema/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
